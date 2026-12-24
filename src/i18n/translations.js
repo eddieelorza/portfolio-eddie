@@ -87,7 +87,7 @@ export const translations = {
         },
         {
           company: 'Banco Azteca · Paga Fácil',
-          role: 'Product Engineer · Plataforma de Pagos',
+          role: 'Tech Lead · Plataforma de Pagos',
           period: 'Ene 2025 — Mar 2026',
           track: ['prod', 'ing'],
           summary:
@@ -102,8 +102,8 @@ export const translations = {
         },
         {
           company: 'Banco Azteca · Sistema Regional',
-          role: 'Software Engineer · Crédito y Cobranza Regional (segunda etapa)',
-          period: 'Dic 2023 — Ene 2025',
+          role: 'Senior Frontend Engineer · Crédito y Cobranza Regional (segunda etapa)',
+          period: 'Dic 2023 — Dic 2024',
           track: ['ing'],
           summary:
             'Segunda etapa en la plataforma de crédito y cobranza: módulos sobre el core compartido.',
@@ -116,22 +116,22 @@ export const translations = {
         },
         {
           company: 'IDS Comercial',
-          role: 'Fullstack Engineer · Servicios financieros',
+          role: 'Frontend Engineer · Servicios financieros',
           period: 'Abr 2023 — Dic 2023',
           track: ['ing'],
           summary:
-            'Aplicaciones para proyectos de pensiones y banca con React, Java e integraciones por API.',
+            'Plataformas de back office y ahorro para el retiro, con React y JavaScript.',
           impact: [
-            'Coordiné prioridades y decisiones técnicas del frontend.',
-            'Participé en análisis de requerimientos, historias de usuario y backlog.',
-            'Trabajé en optimización de rendimiento y prácticas de observabilidad.',
+            'Fui responsable del desarrollo frontend de las plataformas.',
+            'Desarrollé y migré módulos en React y JavaScript.',
+            'Colaboré con el equipo de backend en la integración.',
           ],
-          tags: ['React', 'Java', 'APIs', 'Observabilidad'],
+          tags: ['React', 'JavaScript', 'APIs'],
         },
         {
           company: 'Banco Azteca · Sistema Regional',
-          role: 'Software Engineer · Crédito y Cobranza Regional (primera etapa)',
-          period: 'Oct 2022 — Abr 2023',
+          role: 'Frontend Engineer · Crédito y Cobranza Regional (primera etapa)',
+          period: 'Oct 2022 — Mar 2023',
           track: ['ing'],
           summary:
             'Primera etapa: mantener el sistema heredado mientras se construía la nueva base de microfrontends.',
@@ -144,7 +144,7 @@ export const translations = {
         },
         {
           company: 'MRCI',
-          role: 'Product & Software Engineer',
+          role: 'Frontend Developer',
           period: 'Nov 2021 — Oct 2022',
           track: ['prod', 'ing'],
           summary:
@@ -618,9 +618,9 @@ export const translations = {
           },
         },
         {
-          title: 'Tastify · SaaS para restaurantes',
-          tag: 'Producto propio · SaaS',
-          status: 'Listo para piloto',
+          title: 'Tastify · Producto para restaurantes',
+          tag: 'Producto propio · MVP',
+          status: 'MVP funcional',
           role: 'Producto propio, end-to-end',
           period: 'Abr 2026 — Actualidad',
           description:
@@ -723,8 +723,6 @@ export const translations = {
                 body: 'Una capa de venta en la mesa, no otro punto de venta: así el piloto no exige integrarse con la caja ni con el inventario.',
                 points: [
                   'Cada platillo registra si se pidió solo, por recomendación de la IA o por sugerencia de acompañamiento, para medir cuánto mueve cada canal.',
-                  'Cliente objetivo: restaurantes independientes casual-premium, de una a tres sucursales, con ticket de 400 a 800 pesos.',
-                  'Los precios de los planes son propuestas para validar en pilotos, todavía no son precios publicados.',
                 ],
               },
               {
@@ -916,7 +914,7 @@ export const translations = {
         {
           title: 'Paga Fácil',
           tag: 'Producto fintech',
-          role: 'Product Engineer · Plataforma de Pagos',
+          role: 'Tech Lead · Plataforma de Pagos',
           period: 'Ene 2025 — Mar 2026',
           description:
             'PWA de Banco Azteca con la que clientes de crédito pagan en línea, sin ir a sucursal. Lideré la iniciativa y a un equipo fullstack de 5 personas —del discovery a producción— y migré la pasarela de Vue 2 a React como microfrontend federado con configuración de PWA.',
@@ -1030,8 +1028,8 @@ export const translations = {
         {
           title: 'Sistema Regional',
           tag: 'Plataforma interna · Microfrontends',
-          role: 'Software Engineer · Crédito y Cobranza Regional',
-          period: 'Oct 2022 — Ene 2025, en dos etapas',
+          role: 'Frontend Engineer → Senior Frontend Engineer',
+          period: 'Oct 2022 — Dic 2024, en dos etapas',
           description:
             'Plataforma interna de crédito y cobranza que convivía con un sistema heredado. Desarrollé el core frontend —la base común que los microfrontends consumen en tiempo de ejecución con Module Federation— y tres de sus módulos: administración de usuarios, información crediticia del cliente y portafolio por cliente.',
           metrics: [
@@ -1373,7 +1371,7 @@ export const translations = {
       eyebrow: 'Contacto',
       title: '¿Trabajamos *juntos*?',
       description:
-        'Estoy abierto a roles de Software Engineer, Product Engineer y liderazgo técnico en fintech, pagos y producto con IA. Si crees que encajo, hablemos.',
+        'Me interesan los retos de Software Engineering y Product Engineering en fintech, pagos y producto con IA. Si quieres platicar, escríbeme.',
       cta: 'Enviar un mensaje',
       form: {
         name: 'Nombre',
@@ -1498,7 +1496,7 @@ export const translations = {
         },
         {
           company: 'Banco Azteca · Paga Fácil',
-          role: 'Product Engineer · Payments Platform',
+          role: 'Tech Lead · Payments Platform',
           period: 'Jan 2025 — Mar 2026',
           track: ['prod', 'ing'],
           summary:
@@ -1513,8 +1511,8 @@ export const translations = {
         },
         {
           company: 'Banco Azteca · Sistema Regional',
-          role: 'Software Engineer · Regional Credit & Collections (second stint)',
-          period: 'Dec 2023 — Jan 2025',
+          role: 'Senior Frontend Engineer · Regional Credit & Collections (second stint)',
+          period: 'Dec 2023 — Dec 2024',
           track: ['ing'],
           summary:
             'Second stage on the credit and collections platform: modules built on the shared core.',
@@ -1527,22 +1525,22 @@ export const translations = {
         },
         {
           company: 'IDS Comercial',
-          role: 'Fullstack Engineer · Financial services',
+          role: 'Frontend Engineer · Financial services',
           period: 'Apr 2023 — Dec 2023',
           track: ['ing'],
           summary:
-            'Applications for pension and banking projects with React, Java and API integrations.',
+            'Back-office and retirement savings platforms built with React and JavaScript.',
           impact: [
-            'I coordinated frontend priorities and technical decisions.',
-            'I took part in requirements analysis, user stories and backlog work.',
-            'I worked on performance optimization and observability practices.',
+            'I owned frontend development for the platforms.',
+            'I built and migrated React and JavaScript modules.',
+            'I worked with the backend team on integration.',
           ],
-          tags: ['React', 'Java', 'APIs', 'Observability'],
+          tags: ['React', 'JavaScript', 'APIs'],
         },
         {
           company: 'Banco Azteca · Sistema Regional',
-          role: 'Software Engineer · Regional Credit & Collections (first stint)',
-          period: 'Oct 2022 — Apr 2023',
+          role: 'Frontend Engineer · Regional Credit & Collections (first stint)',
+          period: 'Oct 2022 — Mar 2023',
           track: ['ing'],
           summary:
             'First stage: maintaining the legacy system while the new microfrontend foundation was built.',
@@ -1555,7 +1553,7 @@ export const translations = {
         },
         {
           company: 'MRCI',
-          role: 'Product & Software Engineer',
+          role: 'Frontend Developer',
           period: 'Nov 2021 — Oct 2022',
           track: ['prod', 'ing'],
           summary:
@@ -2029,9 +2027,9 @@ export const translations = {
           },
         },
         {
-          title: 'Tastify · SaaS for restaurants',
-          tag: 'Own product · SaaS',
-          status: 'Ready for pilot',
+          title: 'Tastify · Product for restaurants',
+          tag: 'Own product · MVP',
+          status: 'Working MVP',
           role: 'My own product, end to end',
           period: 'Apr 2026 — Present',
           description:
@@ -2134,8 +2132,6 @@ export const translations = {
                 body: 'A selling layer at the table rather than another point of sale, so a pilot needs no integration with the till or the inventory.',
                 points: [
                   'Every dish records whether it was ordered on its own, by AI recommendation or from a side suggestion, so a pilot can measure what each channel moves.',
-                  'Target customer: independent casual-premium restaurants, one to three locations, with a 400 to 800 peso ticket.',
-                  'The plan prices are proposals to validate in pilots, not published prices yet.',
                 ],
               },
               {
@@ -2327,7 +2323,7 @@ export const translations = {
         {
           title: 'Paga Fácil',
           tag: 'Fintech product',
-          role: 'Product Engineer · Payments Platform',
+          role: 'Tech Lead · Payments Platform',
           period: 'Jan 2025 — Mar 2026',
           description:
             'Banco Azteca PWA that lets credit customers pay online without visiting a branch. I led the initiative and a fullstack team of 5 — from discovery to production — and migrated the gateway from Vue 2 to React as a federated microfrontend with PWA configuration.',
@@ -2441,8 +2437,8 @@ export const translations = {
         {
           title: 'Regional System',
           tag: 'Internal platform · Microfrontends',
-          role: 'Software Engineer · Regional Credit & Collections',
-          period: 'Oct 2022 — Jan 2025, in two stints',
+          role: 'Frontend Engineer → Senior Frontend Engineer',
+          period: 'Oct 2022 — Dec 2024, in two stints',
           description:
             'An internal credit and collections platform running alongside a legacy system. I built the frontend core — the shared base the microfrontends consume at runtime with Module Federation — and three of its modules: user administration, customer credit information and portfolio by customer.',
           metrics: [
@@ -2784,7 +2780,7 @@ export const translations = {
       eyebrow: 'Contact',
       title: 'Want to work *together*?',
       description:
-        "I'm open to Software Engineer, Product Engineer and technical leadership roles in fintech, payments and AI products. If you think I'd be a fit, let's talk.",
+        "I'm interested in software and product engineering challenges in fintech, payments and AI products. If you'd like to talk, drop me a line.",
       cta: 'Send a message',
       form: {
         name: 'Name',
